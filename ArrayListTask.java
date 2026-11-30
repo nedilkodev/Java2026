@@ -16,5 +16,9 @@ public class ArrayListTask {
         for (String color : colors) {
             System.out.println(" " + color);
         }
+
+        // 3
+        colors.add(0, "White");
+        System.out.println(colors);
     }
 }
