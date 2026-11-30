@@ -20,5 +20,9 @@ public class ArrayListTask {
         // 3
         colors.add(0, "White");
         System.out.println(colors);
+
+        // 4
+        int index = 2;
+        System.out.println(index + ": " + colors.get(index));
     }
 }
