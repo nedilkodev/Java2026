@@ -64,5 +64,14 @@ public class ArrayListTask {
         System.out.println(colors.isEmpty());
         System.out.println(copy.isEmpty());
 
+        // 14
+        colors.ensureCapacity(3);
+        colors.add("Red");
+        System.out.println(colors.size());
+        System.err.println(colors);
+
+        // 15
+        colors.trimToSize();
+        System.out.println(colors.size());
     }
 }
