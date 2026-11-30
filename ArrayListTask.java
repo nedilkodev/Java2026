@@ -11,5 +11,10 @@ public class ArrayListTask {
         colors.add("Yellow");
         colors.add("Black");
         System.out.println("Colors: " + colors);
+
+        // 2
+        for (String color : colors) {
+            System.out.println(" " + color);
+        }
     }
 }
