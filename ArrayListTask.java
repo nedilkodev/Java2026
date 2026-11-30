@@ -52,5 +52,8 @@ public class ArrayListTask {
         // 10
         Collections.reverse(colors);
         System.out.println(colors);
+
+        // 11
+        System.out.println(colors.equals(copy));
     }
 }
