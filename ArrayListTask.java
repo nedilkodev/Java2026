@@ -48,5 +48,9 @@ public class ArrayListTask {
         // 9
         ArrayList<String> copy = (ArrayList<String>) colors.clone();
         System.out.println(copy);
+
+        // 10
+        Collections.reverse(colors);
+        System.out.println(colors);
     }
 }
