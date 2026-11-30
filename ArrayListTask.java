@@ -32,5 +32,13 @@ public class ArrayListTask {
         // 6
         colors.remove(2);
         System.out.println(colors);
+
+        // 7
+        String target = "Orange";
+        if (colors.contains(target)) {
+            System.out.println("True: " + colors.indexOf(target));
+        } else {
+            System.out.println(target + " not found");
+        }
     }
 }
