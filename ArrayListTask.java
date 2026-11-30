@@ -24,5 +24,9 @@ public class ArrayListTask {
         // 4
         int index = 2;
         System.out.println(index + ": " + colors.get(index));
+
+        // 5
+        colors.set(1, "Orange");
+        System.out.println(colors);
     }
 }
