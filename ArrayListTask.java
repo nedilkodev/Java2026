@@ -40,5 +40,9 @@ public class ArrayListTask {
         } else {
             System.out.println(target + " not found");
         }
+
+        // 8
+        Collections.sort(colors);
+        System.out.println(colors);
     }
 }
