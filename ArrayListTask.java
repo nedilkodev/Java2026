@@ -55,5 +55,9 @@ public class ArrayListTask {
 
         // 11
         System.out.println(colors.equals(copy));
+
+        // 12
+        copy.clear();
+        System.out.println(copy);
     }
 }
