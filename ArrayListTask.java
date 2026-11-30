@@ -59,5 +59,10 @@ public class ArrayListTask {
         // 12
         copy.clear();
         System.out.println(copy);
+
+        // 13
+        System.out.println(colors.isEmpty());
+        System.out.println(copy.isEmpty());
+
     }
 }
