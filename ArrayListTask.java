@@ -28,5 +28,9 @@ public class ArrayListTask {
         // 5
         colors.set(1, "Orange");
         System.out.println(colors);
+
+        // 6
+        colors.remove(2);
+        System.out.println(colors);
     }
 }
